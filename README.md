@@ -1,4 +1,4 @@
-# React Project – Learning Notes
+# React - Project Based Learning 
 
 ## 📦 Parcel (https://parceljs.org/)
 - Dev build  
